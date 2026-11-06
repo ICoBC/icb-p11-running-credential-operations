@@ -1,0 +1,33 @@
+{
+  "course_id": "ICB-P11",
+  "repository": "icb-p11-running-credential-operations",
+  "repository_url": "https://github.com/ICoBC/icb-p11-running-credential-operations",
+  "title": "Running Credential Operations",
+  "subtitle": "Issuing, correcting, expiring and revoking credentials day to day.",
+  "version": "1.0.0",
+  "series": "Practitioner",
+  "skill": "Platforms and integration",
+  "level": "2",
+  "level_name": "Operate",
+  "stage": "A",
+  "stage_name": "Ability",
+  "alignment_code": "ICSF-PLAT-L2-A",
+  "badge_name": "Running Credential Operations (Ability, L2)",
+  "hours": "5",
+  "language": "en-GB",
+  "licence": "CC BY 4.0",
+  "licensor": "International Council on Badges and Credentials e.V.",
+  "web": "https://academy.icobc.net/courses/icb-p11/",
+  "parts": [
+    "About this course",
+    "The operating model",
+    "Issuing safely",
+    "Changes and revocation",
+    "Earner support",
+    "Records and audit",
+    "Assessment and badge",
+    "Sources and further reading"
+  ],
+  "final_questions": 10,
+  "practice_questions": 22
+}
