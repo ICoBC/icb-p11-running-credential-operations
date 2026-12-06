@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A practical course in which credential operations staff learn to issue, correct, expire and revoke credentials, support earners and keep an audit trail, practising on realistic incidents.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -58,8 +59,7 @@ After this course you can:
 | 4. Keep an audit trail | Records and audit | Module quiz, audit practice, simulation log, final knowledge check |
 | All outcomes (frame for the work) | The operating model | Module quiz, lifecycle practice, simulation log |
 
-**Standards status** (Status as of November 2026; check before publishing.): Open Badges 3.0 and CLR 2.0 are the current specifications [Established]. Platform support is still uneven, so check the conformance certification of the tools you use. <!-- VERIFY: current conformance certification status of the Open Badges 3.0 and CLR 2.0 conformance programmes before publishing. -->
-
+**Standards status** (Status: November 2026.): Open Badges 3.0 and CLR 2.0 are the current specifications [Established]. Platform support is still uneven, so check the conformance certification of the tools you use.
 ## The operating model
 
 ### Why operations need a model
@@ -91,43 +91,7 @@ Where possible, the person who prepares a batch is not the person who approves i
 
 Every credential moves through states. Names differ between platforms, so map your platform's terms to these generic states.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Open Sans, Arial, sans-serif" font-size="14">
-  <title>Credential lifecycle states</title>
-  <desc>Five states of a credential. Draft leads to Issued. Issued leads to Accepted by the earner. Issued or Accepted can lead to Expired or Revoked. A corrected credential is reissued and returns to Issued. Expired and Revoked are end states.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="170" width="130" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="95" y="205" text-anchor="middle" fill="#02375B">Draft</text>
-  <rect x="230" y="170" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="295" y="205" text-anchor="middle" fill="#02375B">Issued</text>
-  <rect x="430" y="170" width="150" height="60" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="505" y="205" text-anchor="middle" fill="#FFFFFF">Accepted by earner</text>
-  <rect x="430" y="40" width="150" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="505" y="75" text-anchor="middle" fill="#02375B">Expired</text>
-  <rect x="430" y="330" width="150" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="505" y="365" text-anchor="middle" fill="#02375B">Revoked</text>
-  <line x1="160" y1="200" x2="228" y2="200" stroke="#02375B" stroke-width="2"/>
-  <polygon points="228,200 218,195 218,205" fill="#02375B"/>
-  <line x1="360" y1="200" x2="428" y2="200" stroke="#02375B" stroke-width="2"/>
-  <polygon points="428,200 418,195 418,205" fill="#02375B"/>
-  <line x1="505" y1="170" x2="505" y2="102" stroke="#4F6576" stroke-width="2"/>
-  <polygon points="505,102 500,112 510,112" fill="#4F6576"/>
-  <line x1="505" y1="230" x2="505" y2="328" stroke="#4F6576" stroke-width="2"/>
-  <polygon points="505,328 500,318 510,318" fill="#4F6576"/>
-  <path d="M 295 170 L 295 70 L 428 70" fill="none" stroke="#4F6576" stroke-width="2"/>
-  <polygon points="428,70 418,65 418,75" fill="#4F6576"/>
-  <path d="M 295 230 L 295 360 L 428 360" fill="none" stroke="#4F6576" stroke-width="2"/>
-  <polygon points="428,360 418,355 418,365" fill="#4F6576"/>
-  <text x="195" y="190" text-anchor="middle" fill="#4F6576">issue</text>
-  <text x="395" y="190" text-anchor="middle" fill="#4F6576">accept</text>
-  <text x="330" y="60" fill="#4F6576">end of validity</text>
-  <text x="330" y="385" fill="#4F6576">withdrawn</text>
-  <path d="M 230 200 C 190 270, 190 270, 230 215" fill="none" stroke="none"/>
-  <text x="620" y="205" fill="#4F6576">Correction: reissue</text>
-  <text x="620" y="225" fill="#4F6576">a new credential, then</text>
-  <text x="620" y="245" fill="#4F6576">withdraw the old one</text>
-  <text x="620" y="75" fill="#4F6576">End state</text>
-  <text x="620" y="365" fill="#4F6576">End state</text>
-</svg>
+![Credential lifecycle states](images/fig-01-credential-lifecycle-states.svg)
 
 Two points matter in daily work. First, expired and revoked are end states: a credential does not return to valid. If revocation was wrong, you issue a new credential and record why. Second, a correction usually means a new credential that replaces the old one, with the old one withdrawn and the link between them recorded.
 
@@ -342,8 +306,7 @@ When something is wrong with a credential, the operator chooses between four act
 | Expire | Ends validity at the planned date | The credential had a validity period |
 | Revoke | Withdraws the credential with immediate effect | Error in award, misconduct, failed audit, fraud finding |
 
-Some platforms cannot change an issued credential at all, because the issued data is fixed so that verifiers can trust it. In that case, every correction is a reissue. Know what your platform does and write it into the procedure. <!-- VERIFY: how credential updates, reissue and status or revocation are handled in Open Badges 3.0 and in the platform used, before publishing platform-specific guidance. -->
-
+Some platforms cannot change an issued credential at all, because the issued data is fixed so that verifiers can trust it. In that case, every correction is a reissue. Know what your platform does and write it into the procedure.
 ### The documented procedure
 
 A documented procedure turns a judgement call into a repeatable process. A good procedure for changes has these elements:
@@ -365,8 +328,7 @@ Revocation affects a person's reputation and sometimes their job. Treat it with 
 - Revoke only on documented grounds that your policy lists.
 - Check the facts first. A claim in an email is not evidence.
 - Use a second approver.
-- Tell the earner the reason in plain terms and name the route to appeal or ask questions, if your policy has one. <!-- VERIFY: any legal duties on notice, appeal or data handling that apply in the organisation's jurisdiction; this course gives no legal advice. -->
-- Record the revocation reason in the form your platform supports, so that a verifier who checks the credential sees that it is withdrawn.
+- Tell the earner the reason in plain terms and name the route to appeal or ask questions, if your policy has one.- Record the revocation reason in the form your platform supports, so that a verifier who checks the credential sees that it is withdrawn.
 
 If your credential owner decides that a revocation was wrong, the route back is a new credential, as the lifecycle in the first module shows.
 
@@ -480,42 +442,7 @@ Experience is a VRITE quality focus. A good support answer is quick, clear, poli
 
 Not every request is for the first line. A simple triage flow helps.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Open Sans, Arial, sans-serif" font-size="14">
-  <title>Incident triage flow</title>
-  <desc>A request arrives and the agent checks identity. If identity is not confirmed, the agent asks for verification. Routine requests are answered with a standard reply. Data changes go to an operator under the procedure. Revocation, legal, privacy or complaint cases go to the credential owner. Every path ends with a case record.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="320" y="20" width="160" height="50" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="50" text-anchor="middle" fill="#FFFFFF">Request arrives</text>
-  <rect x="300" y="110" width="200" height="50" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="140" text-anchor="middle" fill="#02375B">Check who is asking</text>
-  <rect x="40" y="230" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="260" text-anchor="middle" fill="#02375B">Routine question</text>
-  <text x="140" y="280" text-anchor="middle" fill="#02375B">Answer with standard reply</text>
-  <rect x="300" y="230" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="260" text-anchor="middle" fill="#02375B">Data or status change</text>
-  <text x="400" y="280" text-anchor="middle" fill="#02375B">Operator, documented procedure</text>
-  <rect x="560" y="230" width="200" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="255" text-anchor="middle" fill="#02375B">Revocation, privacy,</text>
-  <text x="660" y="275" text-anchor="middle" fill="#02375B">legal or complaint: owner</text>
-  <rect x="280" y="370" width="240" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="400" text-anchor="middle" fill="#02375B">Write the case record</text>
-  <line x1="400" y1="70" x2="400" y2="108" stroke="#02375B" stroke-width="2"/>
-  <polygon points="400,108 395,98 405,98" fill="#02375B"/>
-  <line x1="400" y1="160" x2="400" y2="190" stroke="#02375B" stroke-width="2"/>
-  <line x1="140" y1="190" x2="660" y2="190" stroke="#02375B" stroke-width="2"/>
-  <line x1="140" y1="190" x2="140" y2="228" stroke="#02375B" stroke-width="2"/>
-  <polygon points="140,228 135,218 145,218" fill="#02375B"/>
-  <line x1="400" y1="190" x2="400" y2="228" stroke="#02375B" stroke-width="2"/>
-  <polygon points="400,228 395,218 405,218" fill="#02375B"/>
-  <line x1="660" y1="190" x2="660" y2="228" stroke="#02375B" stroke-width="2"/>
-  <polygon points="660,228 655,218 665,218" fill="#02375B"/>
-  <line x1="140" y1="300" x2="140" y2="335" stroke="#4F6576" stroke-width="2"/>
-  <line x1="400" y1="300" x2="400" y2="368" stroke="#4F6576" stroke-width="2"/>
-  <line x1="660" y1="300" x2="660" y2="335" stroke="#4F6576" stroke-width="2"/>
-  <line x1="140" y1="335" x2="660" y2="335" stroke="#4F6576" stroke-width="2"/>
-  <polygon points="400,368 395,358 405,358" fill="#4F6576"/>
-  <text x="520" y="150" fill="#4F6576">If identity is unclear, ask for verification first</text>
-</svg>
+![Incident triage flow](images/fig-02-incident-triage-flow.svg)
 
 The first step is always to establish who is asking. Someone who claims to be the earner may not be. Do not share personal data or change a credential for an unverified person. Your procedure states what counts as verification, for example a reply from the registered email address.
 
@@ -525,8 +452,7 @@ A good reply has five parts: acknowledge, answer, give the next step, say when t
 
 ### Chat support and AI: scope and escalation
 
-Many organisations offer chat support for earners, and some use an AI assistant for the first answer. If your organisation does this, the operations team defines its scope and escalation, and checks it. These points apply whatever tool is used. <!-- VERIFY: any legal duties on automated assistants, disclosure and data protection in the organisation's jurisdiction; this course gives no legal advice. -->
-
+Many organisations offer chat support for earners, and some use an AI assistant for the first answer. If your organisation does this, the operations team defines its scope and escalation, and checks it. These points apply whatever tool is used.
 **In scope** for a chat assistant, as a rule: answers drawn from approved help text, such as how to claim, how to share, how verification works and what the status of a request is.
 
 **Out of scope**, always handed to a person: changes to a credential, revocation and its reasons, disputes and complaints, privacy requests, anything about a person's job or legal position, and any case where the earner is distressed or the identity is unclear.
@@ -649,8 +575,7 @@ Good records are:
 - **Timely:** written when the action happens, not weeks later.
 - **Factual:** based on evidence, with no speculation about people.
 - **Findable:** one case number links request, decision, action and message.
-- **Protected:** access limited to those who need it, and kept for the period your policy sets. <!-- VERIFY: retention periods and data protection rules that apply to credential records in the organisation's jurisdiction; this course gives no legal advice. -->
-
+- **Protected:** access limited to those who need it, and kept for the period your policy sets.
 Personal data in records follows your organisation's data protection rules. Write only what you need.
 
 ### Reconciliation and review
@@ -906,7 +831,7 @@ A good entry names the case, the action, the date, the people, the reason with i
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing. All items below are public documents from standards bodies and framework owners. Confirm the current versions and addresses before linking.
+Status: November 2026. All items below are public documents from standards bodies and framework owners. Confirm the current versions and addresses before linking.
 
 - 1EdTech Consortium: **Open Badges** specification, version 3.0, and its conformance and certification information.
 - 1EdTech Consortium: **Comprehensive Learner Record (CLR) Standard**, version 2.0.
@@ -915,7 +840,5 @@ Status as of November 2026; check before publishing. All items below are public 
 - ICoBC: **ICB-F01 Digital Badges and Credentials Essentials**, the prerequisite course.
 - ISO/IEC: **ISO/IEC 27001** on information security management systems, as background for access control and records.
 
-<!-- VERIFY: exact titles, current versions, publication dates and web addresses of all sources above before publishing; no addresses are given here on purpose. -->
-
-Time-sensitive facts in this course: the status of Open Badges 3.0 and CLR 2.0 as current specifications, and the level of platform support and conformance certification. Status as of November 2026; check before publishing.
+Time-sensitive facts in this course: the status of Open Badges 3.0 and CLR 2.0 as current specifications, and the level of platform support and conformance certification. Status: November 2026.
 ````
